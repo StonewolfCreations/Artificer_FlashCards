@@ -1,0 +1,113 @@
+{
+  "artifact": "UHB_Artificer_Flashcards_PWA_v2",
+  "created_utc": "2026-07-04T23:15:12.797727+00:00",
+  "source_layout_reference": "docs/exampleUI_reference.png",
+  "source_deck_card_count": 265,
+  "ui_rules": {
+    "main_page_buttons": [
+      "Review",
+      "Test"
+    ],
+    "review_behavior": "term/title at top and meaning at bottom simultaneously; no flip/reveal step",
+    "test_behavior": "meaning prompt with five possible title answer buttons",
+    "bottom_navigation": true,
+    "progress_review_screen": true,
+    "offline_pwa": true
+  },
+  "required_files": [
+    "index.html",
+    "styles.css",
+    "app.js",
+    "manifest.webmanifest",
+    "sw.js",
+    "icons/icon-192.png",
+    "icons/icon-512.png"
+  ],
+  "files": [
+    {
+      "path": "README.txt",
+      "bytes": 712,
+      "sha256": "eaa6a06a14e08dde0e5bcd0dfa73df35fcac00fc574d06fabf38ac84d90cda5d"
+    },
+    {
+      "path": "app.js",
+      "bytes": 175266,
+      "sha256": "3e2a43713af841ae0a913bce4391c2b4664e0c7ff3cdca2c8fd0d96b913b3fbc"
+    },
+    {
+      "path": "docs/UHB_Artificer_Flashcards_PWA_v2_manifest_webmanifest_mirror.docx",
+      "bytes": 37115,
+      "sha256": "2243f4f96d78c0191fe3ff7b590c1311a74ea98c628a9600c1622223011e3894"
+    },
+    {
+      "path": "docs/UHB_Artificer_Flashcards_PWA_v2_package_manifest_mirror.docx",
+      "bytes": 38228,
+      "sha256": "a4c0f1795e81ad0fa400f1ab2f0dec2ecad562e01d24b73197de9e1df235c7f4"
+    },
+    {
+      "path": "docs/exampleUI_reference.png",
+      "bytes": 114558,
+      "sha256": "182b1d95ad8b5e7dc96974e6c1d95549c7bb2ce2acb2d507b1ab9db01bf6f785"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "bytes": 2218,
+      "sha256": "e9fb88ca18b924f53ebb4ea80904bd01c7c8c9566ba769cf4e037b5698daa216"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "bytes": 6155,
+      "sha256": "bddf6919286e1e9f84745031ff176ab1b1e83eeaa647d719735abc252cf58e6a"
+    },
+    {
+      "path": "index.html",
+      "bytes": 614,
+      "sha256": "843aaae55136734f55b15c9c98b9af21c0a348db337378744580fbe904ca0438"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 623,
+      "sha256": "e24d177beb460ff5ab40bd05b6e4831675d6dda5b30d3be1d19115e8bc937e9d"
+    },
+    {
+      "path": "source_deck/UHB_Artificer_Flashcards_265_PWAReady.csv",
+      "bytes": 105995,
+      "sha256": "c837fda07cef1bc04130573b5588050187a8bec2e328cbe288117e1978c3e5df"
+    },
+    {
+      "path": "source_deck/UHB_Artificer_Flashcards_265_PWAReady.docx",
+      "bytes": 64186,
+      "sha256": "b11d0a689d863bcd24aaeaf97d2a8b5668e02f8ff259a2a8fb656b84c1d4a44e"
+    },
+    {
+      "path": "source_deck/UHB_Artificer_Flashcards_265_PWAReady.json",
+      "bytes": 186523,
+      "sha256": "c2e7fa552455d71774c2f634fa1c4b071e9bce0aa6eab1c96d71eea575140b1e"
+    },
+    {
+      "path": "source_deck/UHB_Artificer_Flashcards_265_PWAReady.xlsx",
+      "bytes": 33015,
+      "sha256": "0eecc8f1427fe719a69890945d2d02cc4fec4532d83e45d1a7c9ac554ff8c1a1"
+    },
+    {
+      "path": "source_deck/UHB_Artificer_Flashcards_265_PWAReady_gatekeeper_transcript.docx",
+      "bytes": 41213,
+      "sha256": "7da26cd8183be392a7b1e0ce318419ce65c304c275e5f86d78a603d1750e4aaa"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 4306,
+      "sha256": "60cf5e1e489c465140ef57e28fdf42eb4d87d15befff50949ac697379cdc0f4e"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 769,
+      "sha256": "7e6cbca4a538f73460232e30c28b9a75348eb9f87e830ff8f849a8c0b63b2374"
+    },
+    {
+      "path": "tools/UHB_Artificer_Flashcards_PWA_v2_gatekeeper.py",
+      "bytes": 7543,
+      "sha256": "a0d8f781c66e288e927ffa03f51ec8ad62e96de2f8746a12556af33bd1bfe632"
+    }
+  ]
+}
